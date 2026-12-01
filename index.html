@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>KrivoPlayer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="header-text">KrivoPlayer</h1>
+    </header>
+
+    <main class="container">
+        <!-- БЛОК 1: Список треков -->
+        <section id="list-block" class="block">
+            <h2>Список треков</h2>
+            <ul class="playlist" id="playlist">
+                <li data-index="0">1. Дора — Втюрилась</li>
+                <li data-index="1">2. Краски — Я люблю тебя, Сергей</li>
+                <li data-index="2">3. Нурминский — Белый 500</li>
+                <li data-index="3">4. Гости из будущего — Он чужой</li>
+                <li data-index="4">5. VILLIAN & madk1d — Династия</li>
+            </ul>
+        </section>
+
+        <!-- БЛОК 2: Плеер -->
+        <section id="player-block" class="block hidden">
+            <button id="back-btn" class="back-btn">← Назад к списку</button>
+
+            <div class="track-info">
+                <img id="cover" src="https://placeholder.com" alt="Обложка" class="cover">
+                <h2 id="title">Втюрилась</h2>
+                <p id="artist">Дора</p>
+            </div>
+
+            <!-- Полоса прогресса -->
+            <input type="range" id="progress" value="0" min="0" max="100">
+            <div class="time">
+                <span id="current-time">0:00</span>
+                <span id="duration">0:00</span>
+            </div>
+
+            <!-- Блок кнопок -->
+            <div class="controls">
+                <button id="shuffle" title="Перемешать">🔀</button>
+                <button id="prev" title="Предыдущий">⏮</button>
+                <button id="play" title="Воспроизведение">▶</button>
+                <button id="pause" title="Пауза">⏸</button>
+                <button id="next" title="Следующий">⏭</button>
+            </div>
+
+            <!-- Регулировка громкости -->
+            <div class="volume-box">
+                <span>🔊</span>
+                <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+            </div>
+
+            <!-- Кнопка текста и скачивание -->
+            <div class="extra-buttons">
+                <button id="lyrics-btn">Текст песни</button>
+                <a id="download-btn" href="music/Дора - Втюрилась.mp3" download class="download-btn">Скачать</a>
+            </div>
+
+            <div id="lyrics-box" class="lyrics-box hidden"></div>
+        </section>
+    </main>
+
+    <audio id="audio"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

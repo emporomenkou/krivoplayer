@@ -1,0 +1,183 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #fff;
+}
+
+.header {
+    width: 100%;
+    padding: 20px 0;
+    background-color: #1f1f1f;
+}
+
+.header-text {
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 420px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.block {
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Список треков */
+.playlist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.playlist li {
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 8px;
+    background: #282828;
+    transition: 0.2s;
+}
+
+.playlist li:hover {
+    background: #1db954;
+    color: #000;
+    font-weight: bold;
+}
+
+/* Плеер */
+.back-btn {
+    background: none;
+    border: 1px solid #555;
+    color: #ccc;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.back-btn:hover {
+    color: #fff;
+    border-color: #fff;
+}
+
+.track-info {
+    text-align: center;
+}
+
+.cover {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.track-info h2 {
+    margin: 5px 0;
+    color: #1db954;
+}
+
+.track-info p {
+    margin: 0 0 15px 0;
+    color: #aaa;
+}
+
+#progress {
+    width: 100%;
+    cursor: pointer;
+    accent-color: #1db954;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.controls button {
+    background: #1db954;
+    border: none;
+    color: #000;
+    font-size: 18px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background: #1ed760;
+}
+
+.controls button.active-shuffle {
+    background: #fff;
+    box-shadow: 0 0 8px #1db954;
+}
+
+.volume-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#volume {
+    accent-color: #1db954;
+    cursor: pointer;
+}
+
+.extra-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.extra-buttons button,
+.download-btn {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    background: #282828;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.extra-buttons button:hover,
+.download-btn:hover {
+    background: #383838;
+}
+
+.lyrics-box {
+    margin-top: 15px;
+    padding: 15px;
+    background: #141414;
+    border-radius: 8px;
+    white-space: pre-line;
+    font-size: 14px;
+    line-height: 1.5;
+    max-height: 180px;
+    overflow-y: auto;
+}

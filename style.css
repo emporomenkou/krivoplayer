@@ -1,14 +1,15 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #121212;
-    color: #fff;
+    background-color: black;
+    color: white;
 }
 
 .header {
     width: 100%;
-    padding: 20px 0;
-    background-color: #1f1f1f;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: dimgray;
 }
 
 .header-text {
@@ -19,11 +20,12 @@ body {
 .container {
     max-width: 420px;
     margin: 30px auto;
-    padding: 0 15px;
+    padding-left: 15px;
+    padding-right: 15px;
 }
 
 .block {
-    background: #1e1e1e;
+    background-color: dimgray;
     padding: 20px;
     border-radius: 12px;
 }
@@ -32,7 +34,6 @@ body {
     display: none;
 }
 
-/* Список треков */
 .playlist {
     list-style: none;
     padding: 0;
@@ -44,21 +45,19 @@ body {
     border-radius: 6px;
     cursor: pointer;
     margin-bottom: 8px;
-    background: #282828;
-    transition: 0.2s;
+    background-color: gray;
 }
 
 .playlist li:hover {
-    background: #1db954;
-    color: #000;
+    background-color: limegreen;
+    color: black;
     font-weight: bold;
 }
 
-/* Плеер */
 .back-btn {
     background: none;
-    border: 1px solid #555;
-    color: #ccc;
+    border: 1px solid lightgray;
+    color: lightgray;
     padding: 6px 12px;
     border-radius: 6px;
     cursor: pointer;
@@ -66,8 +65,8 @@ body {
 }
 
 .back-btn:hover {
-    color: #fff;
-    border-color: #fff;
+    color: white;
+    border-color: white;
 }
 
 .track-info {
@@ -77,32 +76,32 @@ body {
 .cover {
     width: 220px;
     height: 220px;
-    object-fit: cover;
     border-radius: 10px;
     margin-bottom: 15px;
 }
 
 .track-info h2 {
-    margin: 5px 0;
-    color: #1db954;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    color: limegreen;
 }
 
 .track-info p {
-    margin: 0 0 15px 0;
-    color: #aaa;
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: lightgray;
 }
 
 #progress {
     width: 100%;
     cursor: pointer;
-    accent-color: #1db954;
 }
 
 .time {
     display: flex;
     justify-content: space-between;
     font-size: 12px;
-    color: #aaa;
+    color: lightgray;
     margin-bottom: 15px;
 }
 
@@ -114,9 +113,9 @@ body {
 }
 
 .controls button {
-    background: #1db954;
+    background-color: limegreen;
     border: none;
-    color: #000;
+    color: black;
     font-size: 18px;
     width: 45px;
     height: 45px;
@@ -125,12 +124,12 @@ body {
 }
 
 .controls button:hover {
-    background: #1ed760;
+    background-color: springgreen;
 }
 
 .controls button.active-shuffle {
-    background: #fff;
-    box-shadow: 0 0 8px #1db954;
+    background-color: white;
+    box-shadow: 0 0 8px limegreen;
 }
 
 .volume-box {
@@ -142,7 +141,6 @@ body {
 }
 
 #volume {
-    accent-color: #1db954;
     cursor: pointer;
 }
 
@@ -156,8 +154,8 @@ body {
     flex: 1;
     text-align: center;
     padding: 10px;
-    background: #282828;
-    color: #fff;
+    background-color: gray;
+    color: white;
     border: none;
     border-radius: 6px;
     text-decoration: none;
@@ -167,13 +165,13 @@ body {
 
 .extra-buttons button:hover,
 .download-btn:hover {
-    background: #383838;
+    background-color: darkgray;
 }
 
 .lyrics-box {
     margin-top: 15px;
     padding: 15px;
-    background: #141414;
+    background-color: black;
     border-radius: 8px;
     white-space: pre-line;
     font-size: 14px;
